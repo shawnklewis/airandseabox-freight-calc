@@ -2,11 +2,12 @@
 
 Command-line port of the freight calculator at <https://airandseabox.com/rates/>.
 
-The site's calculator runs entirely in the browser. `freight.py` reproduces its
-formulas and `tariff.json` is its customs tariff table (594 categories), both
-taken from the page as of 2026-12-31. Output matched the live page to the cent
-on the cases tested. If the site changes its rates, update the constants at the
-top of `freight.py` and refresh `tariff.json`.
+The site's calculator runs entirely in the browser. `freight.py` is a single
+self-contained file that reproduces its formulas and embeds its customs tariff
+table (594 categories), both taken from the page as of 2026-12-31. Output
+matched the live page to the cent on the cases tested. If the site changes its
+rates, update the constants at the top of `freight.py` and the `TARIFF` table
+at the bottom.
 
 Needs Python 3.8+, no dependencies.
 
