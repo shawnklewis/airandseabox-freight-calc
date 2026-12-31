@@ -1,6 +1,12 @@
 # airandseabox-freight-calc
 
-Command-line port of the freight calculator at <https://airandseabox.com/rates/>.
+Command-line port of the freight calculator on the **Rates page of Air & Sea Box
+(IBC / Seabox International Inc.)**: <https://airandseabox.com/rates/>.
+
+**Source:** every rate, fee, formula and the customs duty/VAT table in this repo
+comes from that page, which describes its tariff data as the "IBC-SEABOX
+duty/vat sheet". Nothing here is independently sourced, and this project is not
+affiliated with or endorsed by the company.
 
 The site's calculator runs entirely in the browser. `freight.py` is a single
 self-contained file that reproduces its formulas and embeds its customs tariff
